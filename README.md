@@ -3,10 +3,10 @@
 > A multi-view Excel dashboard analyzing country and regional contributions to overall pharmacy business performance across 2024–2025.
 
 ### Dashboard 1 — Overview
-![Dashboard 1](Pharmcy_dashboad1.png)
+<img width="1366" height="768" alt="Pharmcy dashboad1" src="https://github.com/user-attachments/assets/a3a85f5e-63f5-4f7d-952a-5965cfde6dbe" />
 
 ### Dashboard 2 — Regional & Pharmacy Breakdown
-![Dashboard 2](Pharmacy_dashboard2.png)
+<img width="1366" height="768" alt="Pharmacy dashboard2" src="https://github.com/user-attachments/assets/86d03322-237d-4f45-9987-cbe2a9d2112e" />
 
 ---
 
